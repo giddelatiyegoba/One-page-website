@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Giddel's Personal Portfolio Website</title>
+    <script src="https://kit.fontawesome.com/c2defd7b14.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="Images/images.jpg" class="logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-text">
+            <p>Web designer and Programmer</p>
+            <h1>Hi, I'm <span>Giddel</span><br>Atiyegoba From Canada</h1>  
+        </div>
+    </div>
+<!-----------about----------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="Images/Work 1.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>Giddel Atiyegoba is a passionate and professional Python developer with a strong focus on building impactful digital solutions. He specializes in creating websites, applications, and tools that solve real-world problems and provide value to society.
+
+With a deep interest in technology, and innovation,I combine creativity with technical expertise to design projects that are not only functional but also user-friendly. His work demonstrates a commitment to continuous growth, problem-solving, and delivering high-quality results.
+
+Giddel is also experienced in GitHub, project collaboration, and modern development practices, making him well-prepared to contribute to both personal projects and team-based initiatives.
+
+Beyond coding, he enjoys exploring new challenges, learning advanced techniques, and turning ideas into reality through technology.</p>
+
+                <div class="tab-titles">
+                    <P class="tab-links active-link" onclick="opentab('skills')">Skills</P>
+                    <P class="tab-links" onclick="opentab('experience')">Experience</P>
+                    <P class="tab-links" onclick="opentab('education')">Education</P>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Python Programming</span><br>Writing clean and efficient code for applications and problem-solving</li>
+                        <li><span>Web Development</span><br>Designing and developing websites with functionality and good user experience</li>
+                        <li><span>Version Control (Git & GitHub)</span><br>Managing projects, collaborating, and tracking code changes</li>
+                        <li><span>Image Editing & Graphics</span><br>Basic editing, logo design, and creative adjustments for digital projects</li>
+                        <li><span>Presentation & Communication</span><br>Explaining technical concepts clearly (experience with tech presentations)</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2019 – 2020 | Creative Projects</span><br>Worked on logo design, image editing, and visual enhancements to support digital projects.</li>
+                        <li><span>2020 – 2021 | Technical Presentations</span><br>Delivered talks and presentations on programming, GitHub, and Python, simplifying technical concepts for others.</li>
+                        <li><span>2021 – 2022 | GitHub Projects</span><br>Gained hands-on experience in version control, managing repositories, and collaborating on projects.</li>
+                        <li><span>2012 – 2023 | Web Developer</span><br>Designed and developed responsive websites with modern layouts and user-friendly interfaces.</li>
+                    
+                    </ul>
+                </div>   
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Primary Education 2013-2019 </span><br>Oak Springs Hills School, Port Harcourt.</li>
+                        <li><span>Secondary Education 2019-2025</span><br>Oak Springs Hills School.</li>
+                        <li><span>University 2025-Present</span><br>Rivers State University.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------services------------------ -->
+<div id="service">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-laptop-code"></i>
+                <h2>Customized Websites</h2>
+                <p>Building fast, secure, and responsive websites tailored to client needs.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>Web Application Development</h2>
+                <p>Developing interactive apps that solve real-world problems.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-server"></i>
+                <h2>Project Deployment & Hosting</h2>
+                <p>Setting up projects online with GitHub Pages, Netlify, or custom hosting.</p>
+                <a href="#">Learn more</a>
+            </div>
+ 
+    </div>    
+</div>
+<!-----------------portfolio-------------- ---->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="Images/1cd2045b-3d2d-4b08-a1de-3ff15e4b6fdf.jpg" alt="Project 1">
+                <div class="work">
+                 <h3>Wallpaper development</h3>
+                 <p>A stylish wallapaper generated through our AI</p>
+                 <a href="#"><i class="fa-solid fa-user-tie"></i></a>
+                </div>
+               </div>
+                <div class="layer">
+                    <img src="Images/Pic.jpg">
+                 <h3>Universal Designs</h3>
+                 <p>An extraordinary website used to make designs Universal</p>
+                 <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+                 <div>
+                </div>
+                 <div class="layer">
+                    <img src="Images/Black  hole.jpg">
+                 <h3>Creativity 
+                    hub</h3>
+                 <p>Sessions of letting or users use creativity to make their own website design</p>
+                 <a href="#"><i class="fa-solid fa-book-open"></i></a>
+                </div>
+             </div>
+            </div>
+        <div>
+            <a href="#" class="btn">See more</a>
+          </div>
+ </div>
+<a href="#" class="btn">See more</a>
+    </div>
+</div>
+<!-- --------contact---------- -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <P><i class="fa-solid fa-paper-plane"></i> giddelatiyegoba@gmail.com</P>
+                <p><i class="fa-solid fa-phone"></i> 08020892768</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="">https://www.instagram.com/dfw_darkangel/<i class="fa-brands fa-instagram"></i></a>
+                    <a href="">08020892768<i class="fa-brands fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="contact-rigth">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="7" placeholder="Your Message"></textarea>
+                    <button type="submit">submit</button>
+                </form>
+            </div> 
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+
+
+
+
+
+</script>
+
+
+
+</body>
+</html>
